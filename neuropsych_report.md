@@ -177,7 +177,7 @@ The battery leaves two key questions open. First, is his Trail Making failure ex
 - **Capacity:** his aphasia must not be mistaken for lack of capacity. Any capacity assessment should be done jointly with SLT using supported communication: written key words, yes/no questions, pictures and extra time (Kagan, 1998).
 - **Home and falls:** an occupational therapy and physiotherapy assessment, including kitchen and medication-management tasks, because switching problems affect multi-step tasks. Check that he can summon help, for example with a pendant alarm, since phone use may be difficult.
 - **Driving:** he must not drive. He should notify the licensing authority and complete a specialist driving assessment before any return.
-- **Health:** continue blood-pressure treatment. Give thiamine supplementation per local protocol, since blood levels do not reliably exclude deficiency (NICE, 2010). Advise minimal alcohol.
+- **Health:** continue blood-pressure treatment. Give thiamine supplementation per local protocol, since blood levels do not reliably exclude deficiency (National Institute for Health and Care Excellence [NICE], 2010). Advise minimal alcohol.
 - **Screening:** audiology and vision checks. Mood screening using an observer-rated measure completed by his wife and staff (Stroke Aphasic Depression Questionnaire; Sutcliffe & Lincoln, 1998), with psychology referral if indicated.
 
 ## 7.2 First three months: communication
