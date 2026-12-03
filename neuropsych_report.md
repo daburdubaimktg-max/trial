@@ -3,15 +3,16 @@ title: "Neuropsychological Assessment Report"
 subtitle: "Confidential"
 ---
 
-> **Note to student (delete before submission):** The scores in Section 4 are *illustrative*, picked to match the clinical picture in the brief. Replace them with the scores from your case pack. If any of your scores differ, change the matching sentences in Section 5. The patient's details in square brackets are also placeholders.
+> **Note to student (delete before submission):** The scores in Section 4 are *illustrative*, picked to match the clinical picture in the brief. Replace them with the scores from your case pack. If any of your scores differ, change the matching sentences in Section 5. Education and occupation (in square brackets) are still placeholders.
 
 # 1. Identifying Information
 
 | | |
 |---|---|
 | **Patient** | Mr R. (pseudonym) |
-| **Age / Handedness** | [67] years / right-handed |
+| **Age / Sex / Handedness** | 72 years / male / right-handed |
 | **Education / Occupation** | [14] years / [retired accountant] |
+| **Living situation** | Lives with his wife |
 | **Referral source** | Inpatient stroke medical team |
 | **Reason for referral** | Neuropsychological assessment of cognitive change after a fall and stroke; to inform diagnosis, rehabilitation and discharge planning |
 | **Informant** | Mrs R. (wife) |
@@ -28,36 +29,40 @@ Mr R. was admitted to hospital after a fall at home. On assessment he was found 
 
 ## 2.2 Medical history
 
-[Insert relevant history from your case file, e.g., hypertension, type 2 diabetes, atrial fibrillation, medications.] The fall may have caused a traumatic injury on top of the vascular lesion. This matters because frontal contusions are common after falls and cause similar executive and attentional problems (Lezak et al., 2012). The timing of the fall relative to the stroke (whether the stroke caused the fall, or the fall came first) should be checked with the medical team. He was not reported to have a history of psychiatric illness, alcohol misuse or previous cognitive decline.
+Mr R. has **hypertension**, controlled with medication. It is the main risk factor for stroke, so blood-pressure control is central to preventing another one. He is a non-smoker.
+
+He has a **past history of heavy alcohol use**, including high blood-alcohol levels, but now drinks only occasionally (one to two glasses of wine). This matters for three reasons. First, long-term heavy drinking damages frontal and memory circuits and causes executive and memory problems (Oscar-Berman & Marinković, 2007), so some of his weaknesses may predate the stroke. Second, it raises the risk of both stroke and falls. Third, alcohol-related thiamine deficiency (Wernicke–Korsakoff syndrome) can cause memory problems and should be ruled out medically.
+
+The fall may also have caused a traumatic frontal injury, which produces similar executive problems (Lezak et al., 2012). The medical team should confirm whether the stroke caused the fall or followed it. There is no reported psychiatric history or cognitive decline before admission.
 
 ## 2.3 Psychosocial history
 
-Before admission Mr R. lived with his wife and was fully independent. He managed the household finances, drove, and was socially active, including [community club / volunteering / regular contact with friends]. Staff describe him as socially aware during the assessment: he was polite, made appropriate eye contact, and recognised when he had made errors. This preserved social insight is important. It suggests his difficulties are mainly cognitive and linguistic rather than a broad change in personality or behaviour. It also means he is likely to notice his own problems, which raises the risk of low mood.
+Before admission Mr R. lived with his wife and was fully independent. He managed the finances, drove, and was socially active [add details, e.g., community club]. During assessment he was polite, made good eye contact and recognised his own errors. This preserved social insight suggests his difficulties are cognitive and linguistic rather than a change in personality. It also means he notices his problems, which raises the risk of low mood.
 
 ## 2.4 Behavioural observations
 
-Mr R. was alert, cooperative and well engaged. His speech was fluent in rhythm but sparse, with frequent pauses to search for words and some reliance on general words ("thing", "that one"). He understood simple instructions but asked for longer instructions to be repeated. He tired after about 45 minutes, so testing was done over two sessions. Hearing and vision were adequate for testing with his usual glasses, although formal audiometry had not been done (see Recommendations). Effort appeared good throughout, and the results are considered a valid estimate of his current functioning.
+Mr R. was alert and cooperative. His spontaneous speech was markedly reduced: mostly **one- or two-word utterances**, effortful and halting, with long word-finding pauses and few connecting words (e.g., "wife… home… tired"). He was aware of this and visibly frustrated. He followed simple instructions but asked for longer ones to be repeated. He tired after about 45 minutes, so testing took two sessions. Hearing and vision were adequate for testing, although formal audiometry has not been done. Effort was good, and results are considered valid.
 
 # 3. Test Battery and Rationale
 
-The battery was chosen with a hypothesis-driven approach (Lezak et al., 2012). It targets the functions most likely to be affected by left frontal and perisylvian damage: executive function, attention and working memory, expressive and receptive language, and memory. It also includes measures of premorbid ability and mood, so that change can be judged against his own baseline and emotional factors can be considered.
+The battery was hypothesis-driven (Lezak et al., 2012). It targets the functions most at risk from left frontal and perisylvian damage (executive function, attention, language and memory) and includes measures of premorbid ability and mood.
 
 | Domain | Test | Why it was chosen |
 |---|---|---|
-| Premorbid ability | Test of Premorbid Functioning (TOPF; Wechsler, 2011) | Reading of irregular words is relatively resistant to brain injury, so it estimates pre-injury IQ as a baseline for comparison. |
-| General intellect | Wechsler Adult Intelligence Scale – IV (WAIS-IV; Wechsler, 2008) | Gives index scores for verbal comprehension, perceptual reasoning, working memory and processing speed. Shows whether difficulties are specific (verbal/frontal) or global. |
-| Memory | Wechsler Memory Scale – IV (WMS-IV; Wechsler, 2009): Logical Memory, Verbal Paired Associates, Visual Reproduction | Separates verbal from visual memory, and immediate recall, delayed recall and recognition. This helps tell apart a frontal *retrieval* problem from a true *storage* problem. |
-| Naming | Boston Naming Test – 2 (BNT-2; Kaplan et al., 2001) | Measures word-finding (anomia), the most common symptom of aphasia after left-hemisphere stroke. |
-| Verbal fluency | Controlled Oral Word Association (FAS) and category fluency (animals) | Phonemic fluency depends heavily on the left frontal lobe; category fluency depends more on temporal semantic stores (Baldo et al., 2006). Comparing the two helps localise the problem. |
-| Comprehension | Token Test (De Renzi & Vignolo, 1962) | Sensitive to subtle problems understanding spoken language, especially longer and grammatically complex commands. |
-| Attention / set-shifting | Trail Making Test A & B (Reitan, 1958) | Part A measures speed; Part B adds switching between sets, a frontal executive skill. |
-| Inhibition | Stroop Colour–Word Test (Stroop, 1935) | Measures the ability to suppress an automatic response, linked to the frontal lobes. |
-| Abstract reasoning / flexibility | Wisconsin Card Sorting Test (WCST; Heaton et al., 1993) | Measures concept formation, use of feedback and perseveration, which are classic markers of frontal damage. |
-| Mood | Hospital Anxiety and Depression Scale (HADS; Zigmond & Snaith, 1983) | Depression is common after stroke (Hackett & Pickles, 2014) and can lower test scores. Designed for medically ill patients, so it avoids physical symptoms. |
+| Premorbid ability | Test of Premorbid Functioning (TOPF; Wechsler, 2011) | Irregular-word reading resists brain injury, so it estimates pre-injury IQ as a baseline. |
+| General intellect | WAIS-IV (Wechsler, 2008) | Index scores show whether difficulties are specific (verbal/executive) or global. |
+| Memory | WMS-IV Older Adult Battery (Wechsler, 2009): Logical Memory, Verbal Paired Associates, Visual Reproduction | Separates verbal from visual memory, and recall from recognition, to distinguish *retrieval* from *storage* problems. |
+| Naming | Boston Naming Test – 2 (Kaplan et al., 2001) | Measures word-finding, the core symptom of aphasia. |
+| Verbal fluency | Phonemic (FAS) and category (animals) fluency | Phonemic fluency relies on the left frontal lobe, category fluency on temporal semantic stores (Baldo et al., 2006). |
+| Comprehension | Token Test (De Renzi & Vignolo, 1962) | Sensitive to subtle comprehension problems for longer, complex commands. |
+| Attention / switching | Trail Making Test A & B (Reitan, 1958) | Part A measures speed; Part B adds set-switching. |
+| Inhibition | Stroop Test (Stroop, 1935) | Measures suppression of automatic responses. |
+| Flexibility | Wisconsin Card Sorting Test (Heaton et al., 1993) | Measures concept formation and perseveration, classic frontal markers. |
+| Mood | HADS (Zigmond & Snaith, 1983) | Post-stroke depression is common (Hackett & Pickles, 2014) and can lower scores; avoids physical symptoms. |
 
 # 4. Results
 
-Scores are reported as standard scores (SS; mean = 100, SD = 15), scaled scores (ss; mean = 10, SD = 3), T-scores (mean = 50, SD = 10) or percentiles, using age-appropriate norms (Strauss et al., 2006). Descriptors: ≥ 110 high average; 90–109 average; 80–89 low average; 70–79 borderline; ≤ 69 extremely low/impaired.
+Scores are reported as standard scores (SS; mean = 100, SD = 15), scaled scores (ss; mean = 10, SD = 3), T-scores (mean = 50, SD = 10) or percentiles, using norms for his age (70–74 years) and, where available, education (Strauss et al., 2006). The WMS-IV Older Adult Battery (ages 65–90) was used. Descriptors: ≥ 110 high average; 90–109 average; 80–89 low average; 70–79 borderline; ≤ 69 extremely low/impaired.
 
 | Domain | Measure | Score | Descriptor |
 |---|---|---|---|
@@ -88,61 +93,56 @@ Scores are reported as standard scores (SS; mean = 100, SD = 15), scaled scores 
 
 ## 5.1 Premorbid functioning and overall ability
 
-Mr R.'s premorbid ability is estimated to be in the average range (TOPF SS 106), which fits his education and work history. His current Full Scale IQ (84) is well below this, which points to a real decline. However, the decline is uneven. Perceptual (non-verbal) reasoning is still average (101) and close to his baseline, while working memory (77) and processing speed (79) are borderline. This uneven profile argues against a general dementia-like decline. It points instead to focal damage that mainly affects verbal and executive systems, consistent with the left frontal and perisylvian lesions.
+Premorbid ability is estimated as average (TOPF SS 106). Current Full Scale IQ (84) is well below this, showing real decline. The decline is uneven, however. Perceptual reasoning remains average (101), while working memory (77) and processing speed (79) are borderline. This argues against a global, dementia-like decline and points to focal damage to verbal and executive systems. Two cautions apply: his age and drinking history may mean mild executive weaknesses existed before the stroke, and his language problems may slightly lower the reading-based TOPF estimate.
 
 ## 5.2 Attention and working memory: the "multiple speakers" problem
 
-His borderline working memory and slow processing speed help explain why he cannot follow group conversations. Listening to two or more people at once requires holding several streams of speech in mind, filtering out the speaker you are not attending to, and switching quickly between speakers. These are all working memory and executive functions supported by the frontal lobes (Stuss & Alexander, 2007). Mr R.'s impaired Trail Making B (switching) and Stroop (inhibition), together with an intact Trail Making A, show that his basic speed is relatively preserved but his control of attention is not. When people talk over each other, he probably cannot suppress the competing voice or switch between speakers fast enough. Mild comprehension problems (Token Test) make this worse, because each sentence takes him more effort to process. Untreated hearing loss, which is common at his age, could also add to this difficulty and needs to be ruled out.
+Following several speakers requires holding multiple speech streams in mind, filtering out the unattended voice, and switching quickly. These are frontal working-memory and executive functions (Stuss & Alexander, 2007). Mr R.'s Trail Making A was near average but Trail Making B and Stroop were impaired: his basic speed is relatively preserved, but his *control* of attention is not. When people talk over each other, he probably cannot suppress the competing voice or switch fast enough. His comprehension difficulty makes each sentence more effortful, adding to the load. Age-related hearing loss may also contribute and should be ruled out.
 
 ## 5.3 Memory
 
-The family's concern about memory is valid but needs careful interpretation. Mr R. learned and recalled verbal information (stories, word pairs) poorly. However, two findings suggest this is mainly a problem of *getting information in and back out* rather than of *storing* it:
-
-- His delayed recall was no worse than his immediate recall (Logical Memory I and II both ss 6), so he is not rapidly forgetting what he has learned.
-- His recognition was average. When he was given choices, he could identify information he could not freely recall.
-
-Visual memory was fully average. This "retrieval-type" pattern, with preserved recognition and intact non-verbal memory, is typical of frontal damage (Lezak et al., 2012). His verbal memory scores are also likely lowered by his language difficulties, since stories and word pairs depend on processing language. In practical terms, Mr R. is likely to remember more than he seems to when given cues, reminders and structure. This is an encouraging point for rehabilitation.
+The family's concern is valid, but the pattern is informative. Verbal learning was poor, yet delayed recall was no worse than immediate recall (both ss 6), so he is not rapidly forgetting. Recognition was average, and visual memory was fully average. This retrieval-type pattern is typical of frontal damage (Lezak et al., 2012) and argues against Korsakoff-type amnesia, which causes rapid forgetting and poor recognition. His verbal scores are also likely lowered by his language problems. In practice, he will remember more than he seems to when given cues and structure, which is encouraging for rehabilitation.
 
 ## 5.4 Language
 
-Mr R. shows a clear expressive language impairment. His naming was impaired (BNT-2 T = 32) but improved substantially with phonemic cues (the first sound of the word). This shows the word knowledge is still there and the problem is accessing it. Phonemic (letter) fluency was impaired (T = 28) and clearly worse than category fluency (T = 39). Phonemic fluency depends heavily on the left frontal lobe, especially the inferior frontal gyrus (Broca's area), whereas category fluency relies more on temporal semantic stores (Baldo et al., 2006). His sparse, effortful speech with preserved understanding of simple material fits a *non-fluent or "dynamic"-type aphasia* linked to left frontal damage. In this kind of aphasia, the patient has difficulty generating and selecting words and sentences (Robinson et al., 1998). The mild Token Test impairment shows some receptive involvement for longer, grammatically complex instructions, consistent with the perisylvian lesion. A formal aphasia classification is recommended (Section 6).
+Naming was impaired (BNT-2 T = 32) but improved substantially with phonemic cues, showing that word knowledge is intact and access is the problem. Phonemic fluency (T = 28) was worse than category fluency (T = 39), pointing to left frontal rather than temporal involvement (Baldo et al., 2006). Together with his effortful **one- to two-word ("telegraphic") speech** and relatively preserved understanding of simple material, this fits a **non-fluent, Broca's-type aphasia** from left inferior frontal and perisylvian damage. The halting delivery may also reflect **apraxia of speech**, a problem planning speech movements linked to the left insula (Dronkers, 1996). The mild Token Test impairment shows difficulty with longer, complex sentences, which is common in Broca's aphasia. Formal aphasia classification is recommended (Section 6).
 
 ## 5.5 Executive functioning
 
-On the WCST Mr R. made a high number of perseverative errors (T = 33) and completed only 3 of 6 categories. This means he tended to keep using a strategy after feedback told him it was wrong. Together with his Stroop and Trails B results, this shows a dysexecutive profile: reduced mental flexibility, inhibition and self-monitoring. In daily life this may show up as difficulty with planning, multi-step tasks (e.g., managing finances or cooking a meal), adapting to unexpected changes, and dividing attention. His *social* awareness, however, appears intact. This suggests the damage mainly affects dorsolateral frontal systems (the "thinking" executive functions) rather than orbitofrontal systems (social and emotional behaviour) (Stuss & Alexander, 2007).
+On the WCST Mr R. made many perseverative errors (T = 33) and completed only 3 of 6 categories, continuing with strategies after feedback showed they were wrong. With his Stroop and Trails B results, this shows a dysexecutive profile: reduced flexibility, inhibition and self-monitoring. Day to day, this may affect planning, multi-step tasks such as finances or cooking, and coping with change. His intact social awareness suggests dorsolateral rather than orbitofrontal involvement (Stuss & Alexander, 2007).
 
 ## 5.6 Mood
 
-HADS scores suggest mild depression (10) and mild anxiety (8). Depression affects roughly a third of stroke survivors (Hackett & Pickles, 2014). Because Mr R. is aware of his difficulties, he is at higher risk. Low mood may be slightly lowering his scores on effortful tasks, but it does not explain the focal pattern of the results. Mood should be monitored and treated, as it affects engagement in rehabilitation.
+HADS scores indicate mild depression (10) and anxiety (8). Depression affects about a third of stroke survivors (Hackett & Pickles, 2014), and his insight raises his risk. Low mood may slightly lower effortful scores but does not explain the focal pattern. It should be treated, as it affects engagement in rehabilitation.
 
 ## 5.7 Diagnostic formulation
 
 Overall, the results show a focal pattern of cognitive impairment consistent with left frontal and perisylvian damage:
 
-- **Non-fluent / dynamic-type aphasia:** word-finding difficulty, reduced phonemic fluency, mild comprehension problems for complex language.
+- **Non-fluent, Broca's-type aphasia:** one- to two-word speech, word-finding difficulty, reduced phonemic fluency, mild comprehension problems for complex language. Possible apraxia of speech.
 - **Dysexecutive syndrome:** impaired switching, inhibition, flexibility and working memory, which explains his difficulty with multiple speakers.
 - **Frontal-type (retrieval) memory difficulty** for verbal material, with intact recognition and visual memory.
 - **Mild post-stroke depression and anxiety.**
 
-Non-verbal reasoning, visual memory, basic attention and social awareness are relative strengths. The profile does not suggest a progressive dementia, but a baseline for future comparison has now been set. A possible traumatic contribution from the fall should be considered by the medical team.
+Non-verbal reasoning, visual memory, basic attention and social awareness are relative strengths. The profile does not suggest a progressive dementia, but a baseline for future comparison has now been set. His age and past heavy drinking may have reduced his "cognitive reserve", meaning the brain's ability to cope with damage, and may account for part of the executive weakness. A possible traumatic contribution from the fall should also be considered by the medical team.
 
 # 6. Two Additional Recommended Tests
 
-The current battery identified the core difficulties but left two questions open: (1) what type of aphasia Mr R. has and how severe it is, and (2) how his attention problems affect real-life, multi-source situations. Two further tests are recommended.
+Two questions remain open: what type and severity of aphasia Mr R. has, and how his attention problems play out in real-life listening situations.
 
 ## 6.1 Western Aphasia Battery – Revised (WAB-R; Kertesz, 2007)
 
-**What it is:** A standardised aphasia battery assessing spontaneous speech, auditory comprehension, repetition and naming, plus reading and writing. It produces an Aphasia Quotient (AQ) and classifies aphasia into types (e.g., Broca's, transcortical motor, conduction, anomic).
+**What it is:** A standardised battery assessing spontaneous speech, comprehension, repetition and naming. It produces an Aphasia Quotient (AQ) and classifies aphasia type.
 
-**Why it is needed:** The BNT, fluency tasks and Token Test each assess part of language, but none gives a full profile or a classification. Repetition in particular has not been assessed. It is the key feature that separates Broca's aphasia (impaired repetition) from transcortical motor aphasia (preserved repetition). That distinction matters for localisation and for choosing speech and language therapy (SLT) targets. The WAB-R is widely used in stroke research and clinical practice, has good reliability, and its AQ can be repeated to track recovery during therapy.
+**Why it is needed:** The current tests each sample part of language, but none classifies the aphasia. Repetition, in particular, has not been assessed. It is the key feature separating Broca's aphasia (impaired repetition) from transcortical motor aphasia (preserved repetition), which affects localisation and therapy targets. The spontaneous-speech section also gives a standard fluency measure for his one- to two-word output. The WAB-R is reliable and widely used, and the AQ can be repeated to track recovery.
 
 ## 6.2 Test of Everyday Attention (TEA; Robertson et al., 1994, 1996)
 
-**What it is:** An ecologically valid battery based on everyday scenarios, such as searching maps, listening to lift (elevator) announcements, and counting tones while ignoring distracting tones. It measures selective, sustained, divided attention and attentional switching as separate abilities.
+**What it is:** An ecologically valid battery based on everyday scenarios, such as listening to lift announcements and counting tones while ignoring distractors. It measures selective, sustained and divided attention and switching separately.
 
-**Why it is needed:** Mr R.'s main real-world complaint, not coping when several people talk, is an *auditory divided/selective attention* problem. The current battery measures attention mostly with visual, pen-and-paper tasks (Trails, Stroop). The TEA's auditory subtests (e.g., Elevator Counting with Distraction) and dual-task subtests (Telephone Search While Counting) directly test whether he can attend to one auditory stream while ignoring another, and split attention between two tasks. Results can guide practical strategies and show whether his attention problem is mainly *selective* (filtering) or *divided* (sharing). Robertson et al. (1996) showed that the TEA separates these components and relates to everyday functioning after brain injury.
+**Why it is needed:** His main complaint, not coping with several speakers, is an *auditory* attention problem, but the current battery uses visual, pen-and-paper tasks. Auditory and dual-task subtests (e.g., Elevator Counting with Distraction; Telephone Search While Counting) test directly whether he can follow one sound stream while ignoring another, and whether the problem is mainly *selective* or *divided* attention. The TEA relates to everyday functioning after brain injury (Robertson et al., 1996).
 
-*Related recommendation:* Formal audiology with a speech-in-noise measure should be done before the TEA, so that hearing loss can be separated from attentional causes of his difficulty in group conversation. Hearing loss is common in older adults and linked to cognitive decline (Lin et al., 2013).
+*Related recommendation:* Audiology with a speech-in-noise measure should come first, to separate hearing loss from attentional causes. Hearing loss is common in older adults and linked to cognitive decline (Lin et al., 2013).
 
 # 7. Recommendations and Rehabilitation
 
@@ -150,65 +150,74 @@ The current battery identified the core difficulties but left two questions open
 
 - Refer for intensive SLT. A Cochrane review shows SLT improves functional communication after stroke, with higher-intensity therapy giving better results (Brady et al., 2016).
 - Use **phonemic cueing** therapy for word-finding, building on his good response to first-sound cues on the BNT.
-- Use sentence-generation and discourse-level tasks, which suit dynamic/frontal aphasia.
+- Build from single words to short phrases and sentences, e.g., with sentence-frame and script training.
+- Assess for apraxia of speech. If it is present, add motor-speech therapy.
+- Provide a communication aid (picture/word board or tablet app) for now, so he can make his needs known while speech recovers.
 
 ## 7.2 Executive and attention rehabilitation
 
-- **Goal Management Training (GMT):** a structured programme that teaches the patient to "stop and think", define the goal, break tasks into steps and check progress. A meta-analysis supports its effectiveness for executive deficits (Stamenova & Levine, 2019; Levine et al., 2011).
-- **Attention Process Training** and graded dual-task practice. These are recommended practice standards for attention deficits after acquired brain injury (Cicerone et al., 2019).
+- **Goal Management Training:** teaches "stop and think", goal-setting, breaking tasks into steps and checking progress. A meta-analysis supports it (Stamenova & Levine, 2019; Levine et al., 2011).
+- **Attention Process Training** and graded dual-task practice, recommended for attention deficits after brain injury (Cicerone et al., 2019).
 
 ## 7.3 Memory strategies
 
-- Because recognition is intact, use **external aids and cues**: a diary, a whiteboard calendar, smartphone reminders. Reminder systems reduce everyday memory failures after brain injury (Wilson et al., 2001).
-- Use errorless learning for important new routines, such as medication.
+- Because recognition is intact, use **external aids**: diary, whiteboard calendar, phone reminders. Reminder systems reduce everyday memory failures (Wilson et al., 2001).
+- Use errorless learning for important routines such as medication.
 
 ## 7.4 Communication strategies for family and friends
 
-- Speak **one at a time**, face him, and reduce background noise (turn off the TV, choose quiet cafés).
-- Use short sentences, pause between ideas, and check understanding.
-- Give him extra time to find words. Offer the first sound rather than finishing his sentence.
-- At gatherings, sit him at the end of the table and arrange small-group conversations.
+- Speak **one at a time**, face him, and reduce background noise.
+- Use short sentences and check understanding.
+- Give him time; offer the first sound rather than finishing his sentence.
+- At gatherings, arrange small-group conversations.
 
 ## 7.5 Mood and adjustment
 
-- Monitor mood. Refer to clinical psychology for adapted CBT or adjustment support if symptoms persist. Consider a medical review of antidepressant treatment.
-- Encourage him to return to valued social activities in quieter, structured settings, since social engagement is a protective factor.
-- Offer carer support and stroke-association resources for Mrs R.
+- Monitor mood; refer for adapted CBT or adjustment support if it persists, and consider medical review.
+- Encourage valued social activities in quieter, structured settings.
+- Offer carer support and stroke-association resources to Mrs R.
 
-## 7.6 Safety and independence
+## 7.6 Physical health and lifestyle
 
-- Do an occupational therapy functional assessment (e.g., kitchen task, money management) before discharge.
-- He should **not drive** until cleared through formal driving assessment, given his executive and processing-speed findings.
-- Have a falls-prevention review.
-- Mrs R. may need to support him with financial and legal decisions in the short term. Capacity should be assessed decision-by-decision if needed.
+- **Blood pressure:** continue medication with regular checks.
+- **Alcohol:** avoid or keep to a minimum. Even modest drinking can worsen attention and memory, raise fall risk and slow recovery.
+- **Thiamine:** check levels and supplement if needed.
 
-## 7.7 Review
+## 7.7 Safety and independence
 
-Re-assess in **6–12 months** to measure recovery and adjust rehabilitation goals. Most spontaneous recovery after stroke happens in the first months, so improvement is expected.
+- Occupational therapy functional assessment (e.g., kitchen task, money management) before discharge.
+- **No driving** until cleared by formal driving assessment.
+- Falls-prevention review.
+- Mrs R. may need to support financial decisions in the short term; assess capacity decision-by-decision if needed.
+
+## 7.8 Review
+
+Re-assess in **6–12 months** to measure recovery and update goals.
 
 # 8. Summary for Mrs R.
 
 Dear Mrs R.,
 
-Thank you for helping with your husband's assessment. Here is a plain-language summary of what we found.
+Here is a plain-language summary of your husband's assessment.
 
-The stroke and fall have affected the left front part of your husband's brain. This area helps us find words, organise our thoughts, and focus on one thing while ignoring others.
+The stroke and fall have affected the left front part of his brain. This area helps us find words, organise our thoughts, and focus on one thing while ignoring others.
 
-**Language.** Your husband knows what he wants to say but has trouble getting the words out. When we gave him the first sound of a word, he usually found it. This shows the words are still "stored" but harder to reach.
+**Language.** He understands much more than he can say. At the moment he often speaks in one or two words. He knows what he wants to say, but getting the words out takes great effort. When we gave him the first sound of a word, he usually found it, so the words are still there, just harder to reach.
 
-**Group conversations.** His brain is slower at switching between speakers and filtering out background noise. This is why he struggles when several people talk at once. It is not that he isn't interested or isn't trying.
+**Group conversations.** His brain is slower at switching between speakers and filtering out noise. That is why several people talking at once confuses him. It is not a lack of interest or effort.
 
-**Memory.** His memory store is working better than it seems. When he was given choices or reminders, he remembered much more. The main difficulty is pulling memories out on his own.
+**Memory.** His memory works better than it seems. With choices or reminders, he remembered much more. The main difficulty is recalling things on his own.
 
-**Strengths.** His reasoning about pictures and patterns, his visual memory, and his social skills are still good.
+**Strengths.** His reasoning with pictures and patterns, his visual memory, and his social skills are still good.
 
 **How you can help:**
 
 - Speak one at a time, face him, and keep background noise low.
-- Give him time to answer. Offer the first sound of a word if he is stuck.
+- Give him time to answer, or offer the first sound of a word.
 - Use a calendar, notes, and phone reminders.
+- Help him keep alcohol to a minimum and take his blood-pressure tablets.
 
-He also seems a little low and worried, which is common after a stroke. We are referring him for speech therapy, memory and attention therapy, and emotional support. Improvement is expected, especially in the first year, and we will review him again in 6–12 months.
+He seems a little low and worried, which is common after a stroke. We are referring him for speech therapy and emotional support. Improvement is expected, especially in the first year, and we will review him in 6–12 months.
 
 # 9. References
 
@@ -219,6 +228,8 @@ Brady, M. C., Kelly, H., Godwin, J., Enderby, P., & Campbell, P. (2016). Speech 
 Cicerone, K. D., Goldin, Y., Ganci, K., Rosenbaum, A., Wethe, J. V., Langenbahn, D. M., Malec, J. F., Bergquist, T. F., Kingsley, K., Nagele, D., Trexler, L., Fraas, M., Bogdanova, Y., & Harley, J. P. (2019). Evidence-based cognitive rehabilitation: Systematic review of the literature from 2009 through 2014. *Archives of Physical Medicine and Rehabilitation, 100*(8), 1515–1533.
 
 De Renzi, E., & Vignolo, L. A. (1962). The Token Test: A sensitive test to detect receptive disturbances in aphasics. *Brain, 85*(4), 665–678.
+
+Dronkers, N. F. (1996). A new brain region for coordinating speech articulation. *Nature, 384*(6605), 159–161.
 
 Hackett, M. L., & Pickles, K. (2014). Part I: Frequency of depression after stroke: An updated systematic review and meta-analysis of observational studies. *International Journal of Stroke, 9*(8), 1017–1025.
 
@@ -234,13 +245,13 @@ Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D. (2012). *Neuropsychol
 
 Lin, F. R., Yaffe, K., Xia, J., Xue, Q.-L., Harris, T. B., Purchase-Helzner, E., Satterfield, S., Ayonayon, H. N., Ferrucci, L., & Simonsick, E. M. (2013). Hearing loss and cognitive decline in older adults. *JAMA Internal Medicine, 173*(4), 293–299.
 
+Oscar-Berman, M., & Marinković, K. (2007). Alcohol: Effects on neurobehavioral functions and the brain. *Neuropsychology Review, 17*(3), 239–257.
+
 Reitan, R. M. (1958). Validity of the Trail Making Test as an indicator of organic brain damage. *Perceptual and Motor Skills, 8*(3), 271–276.
 
 Robertson, I. H., Ward, T., Ridgeway, V., & Nimmo-Smith, I. (1994). *The Test of Everyday Attention*. Thames Valley Test Company.
 
 Robertson, I. H., Ward, T., Ridgeway, V., & Nimmo-Smith, I. (1996). The structure of normal human attention: The Test of Everyday Attention. *Journal of the International Neuropsychological Society, 2*(6), 525–534.
-
-Robinson, G., Blair, J., & Cipolotti, L. (1998). Dynamic aphasia: An inability to select between competing verbal responses? *Brain, 121*(1), 77–89.
 
 Stamenova, V., & Levine, B. (2019). Effectiveness of goal management training® in improving executive functions: A meta-analysis. *Neuropsychological Rehabilitation, 29*(10), 1569–1599.
 
