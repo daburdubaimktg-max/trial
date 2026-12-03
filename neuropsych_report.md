@@ -9,7 +9,7 @@ subtitle: "Confidential"
 |---|---|
 | **Patient** | Mr R. (pseudonym) |
 | **Age / Sex / Handedness** | 72 years / male / right-handed |
-| **Education / Occupation** | [years of education] / [former occupation] |
+| **Education / Occupation** | 12 years / retired teacher |
 | **Living situation** | Lives with his wife |
 | **Referral source** | Inpatient stroke medical team |
 | **Reason for referral** | Assessment of cognitive change after a fall and stroke, to inform diagnosis, rehabilitation and discharge planning |
@@ -35,7 +35,7 @@ The fall may also have caused a traumatic frontal injury, which produces similar
 
 ## 2.3 Psychosocial history
 
-Before admission Mr R. was fully independent and socially active [add details, e.g., clubs, friends]. During assessment he was polite, made good eye contact, and recognised his own errors. This preserved social insight suggests his difficulties are cognitive and linguistic rather than a change in personality. It also means he is aware of his problems, which raises the risk of low mood.
+Mr R. completed 12 years of education and worked as a teacher until retirement, a career that relied heavily on spoken communication. Before admission he was fully independent and socially active. During assessment he was polite, made good eye contact, and recognised his own errors. This preserved social insight suggests his difficulties are cognitive and linguistic rather than a change in personality. It also means he is aware of his problems, which raises the risk of low mood.
 
 ## 2.4 Behavioural observations
 
@@ -94,7 +94,7 @@ Centiles are based on age-appropriate norms (Strauss et al., 2006). Descriptors:
 
 ## 5.1 Premorbid and general ability
 
-No reading-based premorbid test was used, which is appropriate because his reading aloud is impaired. Using the best-performance method (Lezak et al., 2012), his Block Design (75th centile), Matrix Reasoning (63rd) and Rey Figure copy (70th) suggest at least average premorbid ability. These non-verbal skills appear largely preserved. This is an important finding: Mr R.'s reasoning is much better than his speech suggests.
+No reading-based premorbid test was used, which is appropriate because his reading aloud is impaired. Using the best-performance method (Lezak et al., 2012), his Block Design (75th centile), Matrix Reasoning (63rd) and Rey Figure copy (70th) suggest at least average premorbid ability. This fits his 12 years of education and his career as a teacher. Teaching is a highly verbal occupation, so his premorbid language skills were probably at least average, which makes his current language scores a marked decline. The loss is also likely to be especially distressing for him, given how central communication was to his working life and identity. These non-verbal skills appear largely preserved. This is an important finding: Mr R.'s reasoning is much better than his speech suggests.
 
 ## 5.2 Language
 
